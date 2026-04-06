@@ -43,7 +43,7 @@ Configure these as class fields on your subclass. They apply to every instance o
 
 - **`requiredPorts`** (`number[]`, optional) — ports that must be accepting connections before the container is considered ready. Used by `startAndWaitForPorts` when no `ports` argument is passed. Set this when your container runs multiple services that all need to be healthy before serving traffic.
 
-- **`sleepAfter`** (`string | number`, default: `"10m"`) — how long to keep the container alive without activity before shutting it down. Accepts a number of seconds or a duration string such as `"30s"`, `"5m"`, or `"1h"`. Activity resets the timer — see `renewActivityTimeout` for manual resets.
+- **`sleepAfter`** (`string | number`, default: `"10m"`) — how long to keep the container alive without activity before shutting it down. Accepts a number of seconds or a duration string such as `"30s"`, `"5m"`, or `"1h"`. Activity resets the timer — refer to `renewActivityTimeout` for manual resets.
 
 - **`envVars`** (`Record<string, string>`, default: `{}`) — environment variables passed to the container on every start. For per-instance variables, pass `envVars` through `startAndWaitForPorts` instead.
 
